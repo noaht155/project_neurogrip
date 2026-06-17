@@ -1,0 +1,9 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Arduino / PlatformIO build artifacts
+*.hex
+*.elf
+build/
+.pio/
